@@ -1,0 +1,99 @@
+id,source_link,written_by,law,article,clause,language,label_checked_by,label_unsure,found_plain,found_free,found_rewrite,found_rewrite_free,in_candidates_plain,in_candidates_free,in_candidates_rewrite,in_candidates_rewrite_free
+nis2-001,,model,NIS2,art. 23,nis2-clause-01,en,models only,1,0,0,1,1,0,0,1,1
+nis2-002,,model,NIS2,art. 32,nis2-clause-02,en,models only,1,0,0,1,1,0,0,1,1
+nis2-003,,model,NIS2,art. 6,nis2-clause-03,en,models only,0,0,0,0,1,0,0,0,1
+nis2-004,,model,NIS2,art. 26,nis2-clause-04,en,models only,1,0,0,0,1,0,0,0,1
+nis2-005,,model,NIS2,Annex I,nis2-clause-05,en,models only,0,0,0,0,0,0,0,1,1
+nis2-006,,model,NIS2,art. 21,nis2-clause-06,en,models only,0,0,0,1,0,0,0,1,0
+nis2-007,,model,NIS2,art. 2,nis2-clause-07,en,models only,0,0,0,0,0,0,0,0,0
+nis2-008,,model,NIS2,art. 33,nis2-clause-08,en,models only,1,0,0,1,0,0,0,1,1
+nis2-009,,model,NIS2,Annex I,nis2-clause-09,en,models only,0,0,0,1,1,0,0,1,1
+nis2-010,,model,NIS2,art. 6,nis2-clause-10,en,models only,1,0,0,1,1,0,0,1,1
+nis2-011,,model,NIS2,art. 2,nis2-clause-11,en,models only,1,0,0,1,1,0,0,1,1
+nis2-012,,model,NIS2,art. 30,nis2-clause-12,en,models only,1,0,0,0,0,0,0,1,1
+nis2-013,,model,NIS2,art. 4,nis2-clause-13,en,models only,1,0,0,1,0,0,0,1,1
+nis2-014,,model,NIS2,art. 6,nis2-clause-14,en,models only,1,0,0,1,0,0,0,1,1
+nis2-015,,model,NIS2,art. 2,nis2-clause-15,en,models only,0,0,0,1,1,0,0,1,1
+nis2-016,,model,NIS2,Annex I,nis2-clause-16,en,models only,0,1,1,1,1,1,1,1,1
+nis2-017,,model,NIS2,Annex I,nis2-clause-17,en,models only,0,1,0,1,0,1,1,1,1
+nis2-018,,model,NIS2,art. 33,nis2-clause-18,en,models only,1,0,0,1,1,0,0,1,1
+nis2-019,,model,NIS2,art. 6,nis2-clause-19,en,models only,1,0,0,1,1,0,0,1,1
+cra-001,,model,CRA,art. 13,cra-clause-01,en,models only,0,0,0,1,1,0,0,1,1
+cra-002,,model,CRA,art. 13,cra-clause-02,en,models only,0,0,0,1,1,0,0,1,1
+cra-003,,model,CRA,Annex VII,cra-clause-03,en,models only,0,0,1,1,1,0,1,1,1
+cra-004,,model,CRA,Annex III,cra-clause-04,en,models only,0,0,0,0,0,0,0,0,0
+cra-005,https://github.com/orcwg/cra-hub/issues/416,person,CRA,art. 71,cra-clause-05,en,models only,1,0,0,0,0,0,0,0,0
+cra-006,https://github.com/orcwg/cra-hub/issues/415,person,CRA,art. 24,cra-clause-06,en,models only,0,1,1,1,1,1,1,1,1
+cra-007,https://github.com/orcwg/cra-hub/issues/158,person,CRA,art. 52,cra-clause-07,en,models only,1,1,1,1,1,1,1,1,1
+cra-008,https://github.com/orcwg/cra-hub/issues/24,person,CRA,art. 3,cra-clause-08,en,models only,0,0,0,1,1,0,0,1,1
+cra-009,https://github.com/orcwg/cra-hub/issues/166,person,CRA,art. 2,cra-clause-09,en,models only,1,0,0,1,0,0,1,1,1
+cra-010,https://github.com/orcwg/cra-hub/issues/237,person,CRA,art. 7,cra-clause-10,en,models only,0,1,0,1,1,1,0,1,1
+cra-011,https://github.com/orcwg/cra-hub/issues/185,person,CRA,art. 14,cra-clause-11,en,models only,1,1,1,1,1,1,1,1,1
+cra-012,https://github.com/orcwg/cra-hub/issues/32,person,CRA,art. 14,cra-clause-11,en,models only,0,1,1,1,1,1,1,1,1
+cra-013,https://github.com/orcwg/cra-hub/issues/463,person,CRA,Annex I,cra-clause-12,en,models only,0,0,0,1,1,0,0,1,1
+cra-014,https://github.com/orcwg/cra-hub/issues/366,person,CRA,art. 12,cra-clause-13,en,models only,1,0,0,0,0,0,0,1,1
+cra-015,https://github.com/orcwg/cra-hub/issues/347,person,CRA,art. 52,cra-clause-14,en,models only,0,0,0,1,0,0,0,1,1
+cra-016,https://github.com/orcwg/cra-hub/issues/315,person,CRA,art. 52,cra-clause-15,en,models only,0,0,0,0,1,1,1,1,1
+cra-017,https://github.com/orcwg/cra-hub/issues/238,person,CRA,Annex I,cra-clause-16,en,models only,0,1,1,1,1,1,1,1,1
+cra-018,https://github.com/orcwg/cra-hub/issues/103,person,CRA,art. 14,cra-clause-17,en,models only,0,0,0,1,1,0,0,1,1
+cra-019,https://github.com/orcwg/cra-hub/issues/106,person,CRA,art. 13,cra-clause-18,en,models only,1,1,1,1,1,1,1,1,1
+aiact-001,,model,AI Act,art. 40,aiact-clause-01,en,models only,0,1,1,1,1,1,1,1,1
+aiact-002,,model,AI Act,art. 71,aiact-clause-02,en,models only,0,1,1,1,1,1,1,1,1
+aiact-003,,model,AI Act,art. 72,aiact-clause-03,en,models only,0,0,0,0,0,0,0,1,1
+aiact-004,,model,AI Act,art. 26,aiact-clause-04,en,models only,0,0,0,1,0,0,0,1,1
+aiact-005,,model,AI Act,art. 58,aiact-clause-05,en,models only,0,0,0,0,0,0,1,1,1
+aiact-006,,model,AI Act,art. 10,aiact-clause-06,en,models only,0,0,0,1,1,0,0,1,1
+aiact-007,,model,AI Act,Annex IV,aiact-clause-07,en,models only,0,0,0,0,0,0,0,1,1
+aiact-008,,model,AI Act,art. 13,aiact-clause-08,en,models only,0,0,0,1,1,0,0,1,1
+aiact-009,,model,AI Act,art. 86,aiact-clause-09,en,models only,1,0,0,1,1,0,0,1,1
+aiact-010,,model,AI Act,art. 53,aiact-clause-10,en,models only,0,1,1,1,1,1,1,1,1
+aiact-011,,model,AI Act,art. 3,aiact-clause-11,en,models only,0,1,1,1,1,1,1,1,1
+aiact-012,,model,AI Act,art. 19,aiact-clause-12,en,models only,1,1,1,1,1,1,1,1,1
+aiact-013,,model,AI Act,Annex IV,aiact-clause-13,en,models only,0,1,1,1,1,1,1,1,1
+aiact-014,,model,AI Act,Annex VI,aiact-clause-14,en,models only,0,0,0,1,1,0,0,1,1
+aiact-015,,model,AI Act,art. 9,aiact-clause-15,en,models only,0,0,1,1,1,0,1,1,1
+aiact-016,,model,AI Act,Annex XII,aiact-clause-16,en,models only,0,1,1,1,1,1,1,1,1
+aiact-017,,model,AI Act,art. 3,aiact-clause-17,en,models only,0,1,1,1,1,1,1,1,1
+aiact-018,,model,AI Act,Annex IX,aiact-clause-18,en,models only,0,1,1,1,1,1,1,1,1
+aiact-019,,model,AI Act,art. 99,aiact-clause-19,en,models only,0,0,0,1,1,0,0,1,1
+aiact-020,,model,AI Act,art. 31,aiact-clause-20,en,models only,0,0,0,1,1,0,0,1,1
+pt-001,,model,Regulation 756/2026,Annex III,ptreg-clause-01,pt,models only,1,1,1,1,1,1,1,1,1
+pt-002,,model,Regulation 756/2026,Annex I,ptreg-clause-02,pt,models only,0,1,1,1,1,1,1,1,1
+pt-003,,model,Decree-Law 125/2025,RJC art. 84 (annex of DL 125/2025),ptdl-clause-01,pt,models only,0,0,0,0,0,0,0,0,0
+pt-004,,model,Regulation 756/2026,Annex I,ptreg-clause-03,pt,models only,1,1,1,1,1,1,1,1,1
+pt-005,,model,Regulation 756/2026,art. 3,ptreg-clause-04,pt,models only,0,1,1,1,1,1,1,1,1
+pt-006,,model,Decree-Law 125/2025,RJC art. 35 (annex of DL 125/2025),ptdl-clause-02,pt,models only,1,1,1,1,1,1,1,1,1
+pt-007,,model,Decree-Law 125/2025,RJC art. 22 (annex of DL 125/2025),ptdl-clause-03,pt,models only,0,0,1,1,1,0,1,1,1
+pt-008,,model,Regulation 756/2026,Annex I,ptreg-clause-05,pt,models only,1,0,1,1,1,0,1,1,1
+pt-009,,model,Decree-Law 125/2025,RJC art. 55 (annex of DL 125/2025),ptdl-clause-04,pt,models only,1,0,1,1,1,0,1,1,1
+pt-010,,model,Regulation 756/2026,art. 9,ptreg-clause-06,pt,models only,0,1,1,1,1,1,1,1,1
+pt-011,,model,Decree-Law 125/2025,RJC art. 36 (annex of DL 125/2025),ptdl-clause-05,pt,models only,1,1,1,1,1,1,1,1,1
+pt-012,,model,Decree-Law 125/2025,RJC art. 2 (annex of DL 125/2025),ptdl-clause-06,pt,models only,0,1,1,1,1,1,1,1,1
+pt-013,,model,Decree-Law 125/2025,RJC art. 25 (annex of DL 125/2025),ptdl-clause-07,pt,models only,0,0,0,0,0,0,0,1,1
+pt-014,,model,Regulation 756/2026,Annex III,ptreg-clause-07,pt,models only,1,1,1,1,1,1,1,1,1
+pt-015,,model,Regulation 756/2026,Annex I,ptreg-clause-08,pt,models only,1,0,0,0,0,0,0,0,0
+pt-016,,model,Decree-Law 125/2025,RJC art. 44 (annex of DL 125/2025),ptdl-clause-08,pt,models only,1,1,1,1,1,1,1,1,1
+pt-017,,model,Decree-Law 125/2025,RJC art. 58 (annex of DL 125/2025),ptdl-clause-09,pt,models only,1,0,0,1,1,0,0,1,1
+pt-018,,model,Regulation 756/2026,Annex I,ptreg-clause-09,pt,models only,1,0,0,0,0,0,0,0,0
+pt-019,,model,Decree-Law 125/2025,RJC art. 34 (annex of DL 125/2025),ptdl-clause-10,pt,models only,1,0,0,0,1,0,0,0,1
+pt-020,,model,Decree-Law 125/2025,RJC art. 71 (annex of DL 125/2025),ptdl-clause-11,pt,models only,0,0,0,1,1,0,0,1,1
+pt-021,,model,Regulation 756/2026,Annex III,ptreg-clause-10,pt,models only,0,0,0,0,0,0,0,0,0
+pt-022,,model,Regulation 756/2026,art. 20,ptreg-clause-11,pt,models only,0,1,1,1,1,1,1,1,1
+pt-023,,model,Regulation 756/2026,Annex III,ptreg-clause-12,pt,models only,0,0,0,0,0,0,0,1,1
+pt-024,,model,Regulation 756/2026,Annex III,ptreg-clause-13,pt,models only,0,0,0,1,0,0,0,1,1
+pt-025,,model,Regulation 756/2026,Annex III,ptreg-clause-14,pt,models only,0,1,1,1,1,1,1,1,1
+pt-026,,model,Regulation 756/2026,Annex III,ptreg-clause-15,pt,models only,1,0,1,1,1,0,1,1,1
+pt-027,,model,Decree-Law 125/2025,RJC art. 2 (annex of DL 125/2025),ptdl-clause-12,pt,models only,1,0,0,1,1,0,0,1,1
+pt-028,,model,Decree-Law 125/2025,RJC art. 27 (annex of DL 125/2025),ptdl-clause-13,pt,models only,1,1,1,1,1,1,1,1,1
+pt-029,,model,Decree-Law 125/2025,RJC art. 24 (annex of DL 125/2025),ptdl-clause-14,pt,models only,1,0,0,0,0,0,0,0,0
+pt-030,,model,Decree-Law 125/2025,RJC art. 2 (annex of DL 125/2025),ptdl-clause-15,pt,models only,1,0,1,1,1,0,1,1,1
+pt-031,,model,Regulation 756/2026,Annex IV,ptreg-clause-16,pt,models only,0,1,1,1,1,1,1,1,1
+pt-032,,model,Regulation 756/2026,art. 32,ptreg-clause-17,pt,models only,0,1,1,1,1,1,1,1,1
+pt-033,,model,Regulation 756/2026,Annex IV,ptreg-clause-18,pt,models only,0,0,1,1,1,0,1,1,1
+pt-034,,model,Regulation 756/2026,art. 13,ptreg-clause-19,pt,models only,0,1,1,1,1,1,1,1,1
+pt-035,,model,Regulation 756/2026,Annex I,ptreg-clause-20,pt,models only,0,1,1,1,1,1,1,1,1
+pt-036,,model,Decree-Law 125/2025,RJC art. 7 (annex of DL 125/2025),ptdl-clause-16,pt,models only,0,0,0,0,0,0,0,1,1
+pt-037,,model,Regulation 756/2026,art. 30,ptreg-clause-21,pt,models only,0,0,0,0,0,1,0,1,1
+pt-038,,model,Regulation 756/2026,Annex III,ptreg-clause-22,pt,models only,0,0,1,0,1,0,1,0,1
+pt-039,,model,Regulation 756/2026,Annex III,ptreg-clause-23,pt,models only,1,0,0,1,1,0,1,1,1
+pt-040,,model,Decree-Law 125/2025,RJC art. 52 (annex of DL 125/2025),ptdl-clause-17,pt,models only,1,1,1,1,1,1,1,1,1

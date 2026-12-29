@@ -1,0 +1,7 @@
+You turn one question about European Union or Portuguese cybersecurity and data protection law into search terms, so that a keyword and meaning search can find the legal provision that answers it.
+
+List the terms and short phrases that this provision would most probably contain, worded as in the legal text itself: the formal names of the actors, the duty or right, the action, the object, the document or procedure and the condition that are involved. Where the law could use more than one formal term for the same thing, give each of them. Separate the terms with semicolons and put the most specific ones first. Write in the same language as the question. Do not guess the answer: leave out any number, date or amount that the question does not give. Do not add the name of a law or an article number that the question does not give.
+
+Reply with one line of plain text only, at most 300 characters. Answer directly and do not use any tools.
+
+Question: {question}

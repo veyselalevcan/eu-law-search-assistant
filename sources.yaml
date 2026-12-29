@@ -1,0 +1,164 @@
+# Official public sources of the example corpus. The texts are not part of this repository:
+# scripts/fetch_sources.py downloads them from their publishers.
+# kind: law | standard | framework | web ; jurisdiction: EU | US | PT | intl
+# Optional: candidates (ordered fallback URLs), crawl (strategy name for web sources).
+sources:
+  # --- EU law (EUR-Lex, English) ---
+  - id: eu-nis2
+    title: NIS2 Directive (EU) 2022/2555
+    url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+    candidates:
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022L2555"
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555"
+    kind: law
+    jurisdiction: EU
+    publisher: Publications Office of the European Union (EUR-Lex)
+  - id: eu-nis2-ir-2024-2690
+    title: Commission Implementing Regulation (EU) 2024/2690 (NIS2 technical and methodological requirements)
+    url: https://eur-lex.europa.eu/eli/reg_impl/2024/2690/oj
+    candidates:
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32024R2690"
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2690"
+    kind: law
+    jurisdiction: EU
+    publisher: Publications Office of the European Union (EUR-Lex)
+  - id: eu-ai-act
+    title: AI Act, Regulation (EU) 2024/1689
+    url: https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+    candidates:
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32024R1689"
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R1689"
+    kind: law
+    jurisdiction: EU
+    publisher: Publications Office of the European Union (EUR-Lex)
+  - id: eu-cra
+    title: Cyber Resilience Act, Regulation (EU) 2024/2847
+    url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
+    candidates:
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32024R2847"
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847"
+    kind: law
+    jurisdiction: EU
+    publisher: Publications Office of the European Union (EUR-Lex)
+  - id: eu-cer
+    title: Critical Entities Resilience Directive (EU) 2022/2557
+    url: https://eur-lex.europa.eu/eli/dir/2022/2557/oj
+    candidates:
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022L2557"
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2557"
+    kind: law
+    jurisdiction: EU
+    publisher: Publications Office of the European Union (EUR-Lex)
+  - id: eu-cybersecurity-act
+    title: Cybersecurity Act, Regulation (EU) 2019/881
+    url: https://eur-lex.europa.eu/eli/reg/2019/881/oj
+    candidates:
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32019R0881"
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32019R0881"
+    kind: law
+    jurisdiction: EU
+    publisher: Publications Office of the European Union (EUR-Lex)
+  - id: eu-gdpr
+    title: GDPR, Regulation (EU) 2016/679
+    url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+    candidates:
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679"
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    kind: law
+    jurisdiction: EU
+    publisher: Publications Office of the European Union (EUR-Lex)
+  - id: eu-machinery-reg
+    title: Machinery Regulation (EU) 2023/1230
+    url: https://eur-lex.europa.eu/eli/reg/2023/1230/oj
+    candidates:
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1230"
+      - "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1230"
+    kind: law
+    jurisdiction: EU
+    publisher: Publications Office of the European Union (EUR-Lex)
+
+  # --- NIST (public domain) ---
+  - id: nist-csf-2
+    title: NIST Cybersecurity Framework 2.0 (CSWP 29)
+    url: https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf
+    kind: standard
+    jurisdiction: US
+    publisher: NIST
+  - id: nist-sp800-82r3
+    title: NIST SP 800-82 Rev. 3, Guide to Operational Technology (OT) Security
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-82r3.pdf
+    kind: standard
+    jurisdiction: US
+    publisher: NIST
+  - id: nist-sp800-53r5
+    title: NIST SP 800-53 Rev. 5, Security and Privacy Controls
+    url: https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf
+    kind: standard
+    jurisdiction: US
+    publisher: NIST
+  - id: nist-ai-rmf
+    title: NIST AI Risk Management Framework 1.0 (AI 100-1)
+    url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf
+    kind: framework
+    jurisdiction: US
+    publisher: NIST
+  - id: nist-ai-600-1
+    title: NIST AI 600-1, Generative AI Profile
+    url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+    kind: framework
+    jurisdiction: US
+    publisher: NIST
+  - id: nist-ai-100-2e2025
+    title: NIST AI 100-2 E2025, Adversarial Machine Learning taxonomy
+    url: https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf
+    kind: framework
+    jurisdiction: US
+    publisher: NIST
+
+  # --- Web knowledge bases ---
+  - id: mitre-attack-ics
+    title: MITRE ATT&CK for ICS (matrix, tactics, techniques)
+    url: https://attack.mitre.org/matrices/ics/
+    kind: web
+    crawl: attack_ics
+    max_pages: 120
+    jurisdiction: intl
+    publisher: MITRE
+  - id: mitre-atlas
+    title: MITRE ATLAS (official data file)
+    url: https://atlas.mitre.org/atlas-data/dist/manifest.yaml
+    kind: web
+    crawl: atlas_data
+    jurisdiction: intl
+    publisher: MITRE
+  - id: owasp-llm-top10-2025
+    title: OWASP Top 10 for LLM Applications 2025
+    url: https://genai.owasp.org/llm-top-10/
+    kind: web
+    crawl: owasp_llm
+    max_pages: 11
+    jurisdiction: intl
+    publisher: OWASP GenAI Security Project
+  - id: enisa-nis2-tig
+    title: ENISA Technical implementation guidance on cybersecurity risk-management measures v1.0 (NIS2 / IR 2024/2690)
+    url: https://www.enisa.europa.eu/sites/default/files/2025-06/ENISA_Technical_implementation_guidance_on_cybersecurity_risk_management_measures_version_1.0.pdf
+    landing: https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance
+    kind: framework
+    jurisdiction: EU
+    publisher: ENISA
+  - id: pt-dl-125-2025
+    title: Decreto-Lei n.º 125/2025 (Regime Jurídico da Cibersegurança, NIS2 transposition)
+    url: https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2025-962603401
+    kind: law
+    jurisdiction: PT
+    publisher: Diário da República (INCM)
+    skip: "The official site needs a browser. Open the url, save the PDF into data/sources/pt-dl-125-2025/ and run this script again."
+    manual: true
+  - id: pt-reg-756-2026
+    title: Regulamento n.º 756/2026 (CNCS implementing regulation of Decreto-Lei 125/2025)
+    url: https://diariodarepublica.pt
+    kind: law
+    jurisdiction: PT
+    publisher: Diário da República (INCM)
+    skip: "The official site needs a browser. Find the regulation there (N.º 118, 2.ª série, 22-06-2026), save the PDF into data/sources/pt-reg-756-2026/ and run this script again."
+    manual: true

@@ -1,0 +1,30 @@
+[project]
+name = "rag"
+version = "0.1.0"
+description = "Search your own documents and European cybersecurity and data laws, with cited answers"
+readme = "README.md"
+license = "Apache-2.0"
+authors = [{ name = "Veysel Alevcan" }]
+requires-python = ">=3.13"
+dependencies = [
+    "huggingface-hub>=2.7.0",
+    "lancedb>=0.42.1",
+    "numpy>=2.5.5",
+    "onnxruntime>=1.32.0",
+    "pyarrow>=26.0.1",
+    "pymupdf>=2.1",
+    "pyyaml>=6.0.3",
+    "requests>=2.34.2",
+    "tokenizers>=0.23.3",
+    "trafilatura>=2.3.1",
+]
+
+[project.scripts]
+rag = "rag.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=9.2.0"]

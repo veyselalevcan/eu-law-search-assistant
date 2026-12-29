@@ -1,0 +1,30 @@
+# A small example corpus: three EU laws. The texts are not part of this repository.
+# uv run python scripts/fetch_sources.py --config sources-small.yaml
+sources:
+- id: eu-nis2
+  title: NIS2 Directive (EU) 2022/2555
+  url: https://eur-lex.europa.eu/eli/dir/2022/2555/oj
+  candidates:
+  - https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32022L2555
+  - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022L2555
+  kind: law
+  jurisdiction: EU
+  publisher: Publications Office of the European Union (EUR-Lex)
+- id: eu-cra
+  title: Cyber Resilience Act, Regulation (EU) 2024/2847
+  url: https://eur-lex.europa.eu/eli/reg/2024/2847/oj
+  candidates:
+  - https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32024R2847
+  - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32024R2847
+  kind: law
+  jurisdiction: EU
+  publisher: Publications Office of the European Union (EUR-Lex)
+- id: eu-gdpr
+  title: GDPR, Regulation (EU) 2016/679
+  url: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+  candidates:
+  - https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016R0679
+  - https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679
+  kind: law
+  jurisdiction: EU
+  publisher: Publications Office of the European Union (EUR-Lex)

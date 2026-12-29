@@ -1,0 +1,76 @@
+id,source_link,written_by,law,article,clause,language,label_checked_by,label_unsure,found_plain,found_free,found_rewrite,found_rewrite_free,in_candidates_plain,in_candidates_free,in_candidates_rewrite,in_candidates_rewrite_free,rewrite_asked_after_plain,rewrite_asked_after_free
+gdpr-001,https://law.stackexchange.com/q/78958,person,GDPR,art. 12,gdpr-clause-01,en,models only,0,1,1,1,1,1,1,1,1,1,0
+gdpr-002,https://law.stackexchange.com/q/94306,person,GDPR,art. 7,gdpr-clause-02,en,person,1,0,0,1,1,0,0,1,1,1,1
+gdpr-003,https://law.stackexchange.com/q/28676,person,GDPR,art. 3,gdpr-clause-03,en,models only,0,0,0,1,1,0,0,1,1,1,0
+gdpr-004,https://law.stackexchange.com/q/85195,person,GDPR,art. 6,gdpr-clause-04,en,person,1,0,0,0,0,0,0,0,1,1,0
+gdpr-005,https://security.stackexchange.com/q/184681,person,GDPR,art. 20,gdpr-clause-05,en,person,1,0,1,1,1,0,1,1,1,1,1
+gdpr-006,https://security.stackexchange.com/q/243935,person,GDPR,art. 44,gdpr-clause-06,en,models only,0,0,0,0,0,0,0,1,1,1,0
+gdpr-007,https://security.stackexchange.com/q/184975,person,GDPR,art. 4,gdpr-clause-07,en,person,0,0,1,1,1,0,1,1,1,1,0
+gdpr-008,https://law.stackexchange.com/q/52811,person,GDPR,art. 12,gdpr-clause-08,en,models only,0,0,0,1,1,0,0,1,1,1,0
+gdpr-009,https://law.stackexchange.com/q/113893,person,GDPR,art. 35,gdpr-clause-09,en,models only,0,0,0,1,1,0,0,1,1,1,1
+gdpr-010,https://law.stackexchange.com/q/92229,person,GDPR,art. 2,gdpr-clause-10,en,models only,0,1,1,1,0,1,1,1,1,1,0
+gdpr-011,https://law.stackexchange.com/q/91839,person,GDPR,art. 77,gdpr-clause-11,en,person,1,1,0,1,1,1,0,1,1,1,0
+gdpr-012,https://law.stackexchange.com/q/101619,person,GDPR,art. 4,gdpr-clause-12,en,models only,0,0,0,1,1,0,0,1,1,1,0
+gdpr-013,https://law.stackexchange.com/q/88613,person,GDPR,art. 12,gdpr-clause-13,en,models only,0,0,0,0,1,0,0,0,1,1,0
+gdpr-014,https://law.stackexchange.com/q/38639,person,GDPR,art. 37 and art. 13,gdpr-clause-14,en,person,1,1,1,1,1,1,1,1,1,1,0
+gdpr-015,https://law.stackexchange.com/q/67729,person,GDPR,art. 12,gdpr-clause-15,en,person,0,1,1,1,1,1,1,1,1,1,0
+gdpr-016,https://law.stackexchange.com/q/13411,person,GDPR,art. 17,gdpr-clause-16,en,models only,0,0,0,1,1,0,0,1,1,1,0
+gdpr-017,https://law.stackexchange.com/q/31808,person,GDPR,art. 15,gdpr-clause-17,en,models only,0,0,0,1,1,0,0,1,1,1,1
+gdpr-018,https://law.stackexchange.com/q/36051,person,GDPR,art. 13,gdpr-clause-18,en,person,1,0,0,0,0,0,0,0,0,1,0
+gdpr-019,https://law.stackexchange.com/q/41307,person,GDPR,art. 39,gdpr-clause-19,en,person,1,1,1,1,1,1,1,1,1,0,0
+gdpr-020,https://law.stackexchange.com/q/31619,person,GDPR,art. 26,gdpr-clause-20,en,models only,0,1,1,1,1,1,1,1,1,1,0
+gdpr-021,https://law.stackexchange.com/q/44221,person,GDPR,art. 2,gdpr-clause-10,en,models only,0,0,0,1,1,0,1,1,1,0,0
+gdpr-022,https://law.stackexchange.com/q/29052,person,GDPR,art. 2,gdpr-clause-10,en,person,1,0,0,1,1,0,0,1,1,1,0
+gdpr-023,https://law.stackexchange.com/q/38749,person,GDPR,art. 17,gdpr-clause-16,en,person,1,0,0,1,1,0,0,1,1,1,1
+gdpr-024,https://law.stackexchange.com/q/89018,person,GDPR,art. 4,gdpr-clause-21,en,person,1,0,0,1,1,0,0,1,1,1,0
+gdpr-025,https://law.stackexchange.com/q/27808,person,GDPR,art. 15,gdpr-clause-17,en,person,1,1,1,1,1,1,1,1,1,0,0
+gdpr-026,https://law.stackexchange.com/q/103780,person,GDPR,art. 12,gdpr-clause-22,en,person,0,0,0,1,1,0,0,1,1,1,0
+gdpr-027,https://law.stackexchange.com/q/84253,person,GDPR,art. 14,gdpr-clause-23,en,models only,0,0,1,1,1,0,1,1,1,1,0
+gdpr-028,https://law.stackexchange.com/q/31621,person,GDPR,art. 17,gdpr-clause-24,en,models only,0,0,1,1,1,0,1,1,1,1,0
+gdpr-029,https://law.stackexchange.com/q/63988,person,GDPR,art. 12 and art. 15,gdpr-clause-25,en,person,0,1,1,1,1,1,1,1,1,1,0
+gdpr-030,https://security.stackexchange.com/q/183767,person,GDPR,art. 32,gdpr-clause-26,en,person,0,0,0,0,0,0,0,1,1,1,0
+gdpr-031,https://law.stackexchange.com/q/44203,person,GDPR,recital 26,gdpr-clause-27,en,person,0,1,1,1,1,1,1,1,1,1,0
+gdpr-032,https://law.stackexchange.com/q/37110,person,GDPR,art. 38,gdpr-clause-28,en,models only,0,0,0,1,1,0,0,1,1,1,0
+gdpr-033,https://law.stackexchange.com/q/34165,person,GDPR,art. 12,gdpr-clause-15,en,person,1,0,0,0,1,0,0,0,1,1,0
+gdpr-034,https://law.stackexchange.com/q/28776,person,GDPR,art. 2,gdpr-clause-29,en,models only,0,0,0,0,0,0,0,1,1,0,0
+gdpr-035,https://law.stackexchange.com/q/28998,person,GDPR,art. 11,gdpr-clause-30,en,models only,0,0,0,0,0,0,0,1,1,0,0
+gdpr-036,https://law.stackexchange.com/q/55862,person,GDPR,art. 15,gdpr-clause-17,en,person,1,1,1,1,1,1,1,1,1,1,0
+gdpr-037,https://law.stackexchange.com/q/93005,person,GDPR,art. 9,gdpr-clause-31,en,person,0,0,1,1,1,0,1,1,1,1,1
+gdpr-038,https://law.stackexchange.com/q/44196,person,GDPR,art. 2,gdpr-clause-10,en,person,1,0,0,1,1,0,0,1,1,1,1
+gdpr-039,https://law.stackexchange.com/q/77870,person,GDPR,art. 12,gdpr-clause-01,en,models only,0,1,0,1,1,1,0,1,1,1,0
+gdpr-040,https://law.stackexchange.com/q/58450,person,GDPR,art. 4,gdpr-clause-21,en,person,1,0,0,0,0,0,0,1,1,1,0
+gdpr-041,https://law.stackexchange.com/q/94638,person,GDPR,art. 4,gdpr-clause-21,en,person,1,0,0,1,1,0,0,1,1,1,0
+gdpr-042,https://law.stackexchange.com/q/32696,person,GDPR,art. 7,gdpr-clause-32,en,person,1,0,0,1,0,0,0,1,1,1,1
+gdpr-043,https://law.stackexchange.com/q/51841,person,GDPR,art. 4,gdpr-clause-21,en,person,1,0,1,1,1,0,1,1,1,1,0
+gdpr-044,https://law.stackexchange.com/q/32068,person,GDPR,art. 3,gdpr-clause-33,en,models only,0,0,0,0,0,0,0,1,1,1,0
+gdpr-045,https://law.stackexchange.com/q/70807,person,GDPR,art. 5,gdpr-clause-34,en,models only,0,1,1,1,1,1,1,1,1,0,0
+gdpr-046,https://law.stackexchange.com/q/62126,person,GDPR,art. 17,gdpr-clause-16,en,models only,0,0,0,1,1,0,0,1,1,1,1
+gdpr-047,https://law.stackexchange.com/q/42274,person,GDPR,art. 7,gdpr-clause-32,en,models only,0,0,0,1,1,0,0,1,1,1,0
+gdpr-048,https://law.stackexchange.com/q/28063,person,GDPR,art. 3,gdpr-clause-03,en,models only,0,0,0,1,0,0,0,1,1,1,0
+gdpr-049,https://law.stackexchange.com/q/103671,person,GDPR,art. 4,gdpr-clause-35,en,models only,0,0,0,1,1,0,0,1,1,1,1
+gdpr-050,https://law.stackexchange.com/q/73349,person,GDPR,art. 17,gdpr-clause-36,en,person,0,0,0,1,1,0,0,1,1,1,0
+gdpr-051,https://law.stackexchange.com/q/26033,person,GDPR,art. 13 and art. 28,gdpr-clause-18,en,person,1,0,0,0,0,0,0,1,1,0,0
+gdpr-052,https://law.stackexchange.com/q/81602,person,GDPR,art. 3,gdpr-clause-03,en,models only,0,0,0,1,1,0,0,1,1,1,0
+gdpr-053,https://law.stackexchange.com/q/32661,person,GDPR,art. 2,gdpr-clause-10,en,person,1,0,0,1,0,0,0,1,1,1,0
+gdpr-054,https://law.stackexchange.com/q/67973,person,GDPR,art. 33,gdpr-clause-37,en,person,0,0,0,0,0,0,0,1,1,1,0
+gdpr-055,https://security.stackexchange.com/q/199149,person,GDPR,art. 4,gdpr-clause-38,en,person,1,0,1,1,1,0,1,1,1,1,0
+gdpr-056,https://law.stackexchange.com/q/96744,person,GDPR,art. 4,gdpr-clause-35,en,person,1,0,0,1,1,0,0,1,1,1,1
+gdpr-057,https://security.stackexchange.com/q/185974,person,GDPR,art. 4,gdpr-clause-21,en,person,1,0,1,1,1,0,1,1,1,0,0
+gdpr-058,https://law.stackexchange.com/q/27637,person,GDPR,art. 3,gdpr-clause-03,en,person,1,0,0,1,1,0,0,1,1,1,1
+gdpr-059,https://law.stackexchange.com/q/19251,person,GDPR,art. 2,gdpr-clause-10,en,person,1,0,1,1,1,0,1,1,1,1,0
+gdpr-060,https://law.stackexchange.com/q/35820,person,GDPR,art. 2,gdpr-clause-10,en,person,1,0,0,0,1,0,0,1,1,0,0
+gdpr-061,https://law.stackexchange.com/q/89010,person,GDPR,art. 13,gdpr-clause-18,en,models only,0,0,0,1,0,0,0,1,1,1,1
+gdpr-062,https://law.stackexchange.com/q/28735,person,GDPR,art. 3,gdpr-clause-03,en,person,1,0,0,0,0,0,0,1,1,1,1
+gdpr-063,https://law.stackexchange.com/q/33601,person,GDPR,art. 32,gdpr-clause-39,en,person,1,1,1,1,1,1,1,1,1,0,0
+gdpr-064,https://law.stackexchange.com/q/60672,person,GDPR,art. 20 and art. 15,gdpr-clause-05,en,person,0,0,0,1,1,0,0,1,1,1,0
+gdpr-065,https://law.stackexchange.com/q/29268,person,GDPR,recital 13 and art. 30,gdpr-clause-40,en,person,0,0,0,1,1,0,0,1,1,0,0
+gdpr-066,https://law.stackexchange.com/q/83257,person,GDPR,art. 2,gdpr-clause-10,en,person,1,0,0,1,1,0,0,1,1,1,0
+gdpr-067,https://law.stackexchange.com/q/106517,person,GDPR,art. 21,gdpr-clause-41,en,models only,0,0,0,1,1,0,0,1,1,1,1
+gdpr-068,https://law.stackexchange.com/q/28959,person,GDPR,art. 6,gdpr-clause-42,en,models only,0,1,1,1,1,1,1,1,1,1,1
+gdpr-069,https://law.stackexchange.com/q/48283,person,GDPR,art. 4,gdpr-clause-21,en,person,1,0,1,1,1,0,1,1,1,1,0
+gdpr-070,https://law.stackexchange.com/q/27795,person,GDPR,art. 4,gdpr-clause-21,en,person,1,1,1,1,1,1,1,1,1,1,0
+gdpr-071,https://law.stackexchange.com/q/96859,person,GDPR,art. 77 and art. 21,gdpr-clause-11,en,person,0,0,0,1,1,0,0,1,1,1,1
+gdpr-072,https://law.stackexchange.com/q/58244,person,GDPR,art. 15,gdpr-clause-17,en,models only,0,1,1,1,1,1,1,1,1,1,0
+gdpr-073,https://law.stackexchange.com/q/60426,person,GDPR,art. 13,gdpr-clause-43,en,person,0,0,0,0,0,0,0,1,1,1,0
+gdpr-074,https://law.stackexchange.com/q/49359,person,GDPR,art. 6,gdpr-clause-44,en,models only,0,0,0,1,1,0,0,1,1,1,1
+gdpr-075,https://law.stackexchange.com/q/28563,person,GDPR,art. 3,gdpr-clause-33,en,models only,0,0,0,1,0,0,0,1,1,1,1
