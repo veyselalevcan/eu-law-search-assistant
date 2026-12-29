@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software or the study, please cite it as below."
+title: "EU law search assistant: finding the right legal clause from an everyday question"
+type: software
+authors:
+  - family-names: Alevcan
+    given-names: Veysel
+    affiliation: "Lusofona University and PDMFC"
+version: 0.1.0
+doi: 10.5281/zenodo.25769071
+license: Apache-2.0
+repository-code: "https://github.com/veyselalevcan/eu-law-search-assistant"
+keywords:
+  - legal information retrieval
+  - query rewriting
+  - retrieval-augmented generation
+  - GDPR
+  - NIS2
+  - Cyber Resilience Act
+  - AI Act
+  - Portuguese law

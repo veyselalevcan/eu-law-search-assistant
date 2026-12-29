@@ -127,4 +127,10 @@ The question texts are not included. See [docs/data-and-licences.md](docs/data-a
 uv run pytest
 ```
 
+## Cite
+
+Veysel Alevcan. EU law search assistant: finding the right legal clause from an everyday question. Version 0.1.0, 2026. Zenodo. https://doi.org/10.5281/zenodo.25769071
+
+The same details are in [CITATION.cff](CITATION.cff).
+
 Copyright 2026 Veysel Alevcan. Licensed under the Apache License 2.0, see [LICENSE](LICENSE).
