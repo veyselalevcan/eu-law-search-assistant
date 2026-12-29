@@ -135,7 +135,8 @@ def test_manifest_is_the_only_source_of_private(tmp_path):
 
 def test_chunk_files_follow_manifest_not_parsed_json():
     files = [ROOT / "data" / "chunks" / f"{v}.jsonl" for v in ("A", "B", "C", "C_parents", "D")]
-    if not all(f.exists() for f in files):
+    files = [f for f in files if f.exists()]
+    if not files:
         pytest.skip("chunk outputs not built")
     m = Manifest.load(ROOT)
     for f in files:

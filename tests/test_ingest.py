@@ -1,4 +1,6 @@
+import importlib.util
 from pathlib import Path
+from types import SimpleNamespace
 
 import pymupdf
 import pytest
@@ -126,3 +128,42 @@ def test_html_headings_and_structure():
     body = [b for b in doc.blocks if "deterministic code" in b.text][0]
     assert body.heading_path[-1] == "Prevention and Mitigation Strategies"
     assert "LLM01:2025" in {i for b in doc.blocks for i in b.control_ids}
+
+
+def _script(name):
+    path = Path(__file__).resolve().parents[1] / "scripts" / f"{name}.py"
+    spec = importlib.util.spec_from_file_location(name, path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def test_configured_title_is_used_for_main_html_only(tmp_path, monkeypatch):
+    ingest = _script("ingest_all")
+    monkeypatch.setattr(ingest, "OUT", tmp_path / "parsed")
+    html = "<html><head><title>{}</title></head><body><article><p>Member States shall adopt measures.</p></article></body></html>"
+    (tmp_path / "pages").mkdir()
+    (tmp_path / "document.html").write_text(html.format("L_2022333EN.01008001.xml"), encoding="utf-8")
+    (tmp_path / "pages" / "sub.html").write_text(html.format("Own page title"), encoding="utf-8")
+    report = {"parsed": [], "failed": [], "unchanged": 0}
+    meta = {"title": "Configured title", "file": "document.html"}
+    ingest._ingest_file("one", meta, tmp_path / "document.html", "https://example.org/a", report)
+    ingest._ingest_file("web", {"title": "Configured title"}, tmp_path / "pages" / "sub.html", "https://example.org/b", report)
+    assert [d["title"] for d in report["parsed"]] == ["Configured title", "Own page title"]
+
+
+def test_fetch_says_when_the_web_page_replaced_a_refused_pdf(tmp_path, capsys):
+    fetch = _script("fetch_sources")
+
+    def get(url):
+        if url.endswith("/pdf"):
+            return SimpleNamespace(status_code=202, headers={"x-amzn-waf-action": "challenge"}, content=b"", url=url)
+        text = "<html><body><article><p>Member States shall adopt measures.</p></article></body></html>"
+        return SimpleNamespace(status_code=200, headers={"content-type": "text/html"}, content=text.encode(),
+                               text=text, url=url)
+
+    src = {"id": "x", "url": "https://example.org/x", "candidates": ["https://example.org/pdf", "https://example.org/html"]}
+    meta = fetch.fetch_document(SimpleNamespace(get=get), src, tmp_path)
+    out = capsys.readouterr().out
+    assert meta["status"] == "ok"
+    assert "https://example.org/pdf was refused (bot challenge" in out and "page numbers will be missing" in out

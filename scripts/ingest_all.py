@@ -101,7 +101,10 @@ def _ingest_file(sid: str, meta: dict, src: Path, url: str, report: dict, title:
             doc = parse_pdf(src, doc_id, kind=kind, private=False, title=title or meta.get("title"))
             doc.source = url
         else:
-            doc = parse_html(src.read_text(encoding="utf-8", errors="replace"), doc_id, url=url, kind=kind, title=title)
+            # the configured title names the source's main document; crawled subpages keep their own
+            main_title = meta.get("title") if src.name == meta.get("file") else None
+            doc = parse_html(src.read_text(encoding="utf-8", errors="replace"), doc_id, url=url, kind=kind,
+                             title=title or main_title)
         _save(doc, digest, {"fetched_at": meta.get("fetched_at"), "local_file": str(src), "source_id": sid,
                             "publisher": meta.get("publisher"), "jurisdiction": meta.get("jurisdiction")}, report)
     except Exception as e:

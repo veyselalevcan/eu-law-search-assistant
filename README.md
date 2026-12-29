@@ -24,6 +24,8 @@ Research software. It is not legal advice, and it has not been reviewed by a law
 
 Needs [uv](https://docs.astral.sh/uv/) and Python 3.13. Commands are for PowerShell and also work in a Unix shell.
 
+Rough times for a first run on one Windows PC: install 38 s, fetch 22 s, index 54 s, first search 80 s.
+
 1. Install.
 
 ```powershell
@@ -40,16 +42,29 @@ uv run python scripts/fetch_sources.py --config sources-small.yaml
 uv run rag index
 ```
 
+EUR-Lex may refuse a PDF download. The fetch script then takes the web page version of that law and says so. Citations of that law have no page numbers.
+
 3. Search. The first run downloads the reranker model from Hugging Face. Add `--fast` to skip the reranker.
 
 ```powershell
 uv run rag search "how long do we have to report a data breach"
 ```
 
-4. Ask for a cited answer. This needs `agy` installed and signed in, and sends the question and the passages to a cloud model.
+4. Ask for a cited answer. This needs `agy`, the Antigravity command line tool from Google ([how to install it](https://antigravity.google/docs/cli-getting-started)). Install it and sign in first. The command sends the question and the passages to a cloud model.
 
 ```powershell
 uv run rag ask "how long do we have to report a data breach"
+```
+
+Part of the output from one real run, shortened where you see `[...]`:
+
+```text
+> [!question] how long do we have to report a data breach
+>
+> A controller must notify the supervisory authority of a personal data breach without undue delay and, where feasible, not later than 72 hours after having become aware of it, [...] [^1][^2]. [...]
+
+[^1]: [GDPR, Regulation (EU) 2016/679, p. 17]([...]) `src-eu-gdpr::C::00078`
+[^2]: [GDPR, Regulation (EU) 2016/679, p. 52]([...]) `src-eu-gdpr::C::00218`
 ```
 
 Your own documents go into their own collection. They are marked private unless you add `--public`.
@@ -75,6 +90,8 @@ Choose with `--method`. The reranker always scores passages against your origina
 | `rewrite` | keyword search with the question and with its rewrite | yes |
 | `rewrite-free` | the `free` lists with the question and with its rewrite | yes |
 
+The first use of `--method free` also downloads a small embedding model and embeds every passage. For the three laws this took about 6 minutes on one Windows PC.
+
 ## Main results
 
 A question is missed when the labelled clause is not among the passages that would be given to the answering model (at most 10 passages, 2500 tokens). Lower is better.
@@ -87,6 +104,7 @@ A question is missed when the labelled clause is not among the passages that wou
 ## Main limits
 
 - Only search was measured. Whether the answers get better was not tested.
+- An answer can be correct but incomplete: asked how long there is to report a data breach, the assistant answered from the GDPR and did not mention the incident reporting deadlines in NIS2 and the Cyber Resilience Act.
 - The free methods use small embedding models. A larger one might close part of the gap.
 - In the second set, 83 of the 98 questions were written by a model, not by a person.
 - No lawyer checked the labels. Models alone checked 31 of 75 labels in the first set and all 98 in the second.

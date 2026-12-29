@@ -157,6 +157,10 @@ def fetch_document(f: Fetcher, src: dict, d: Path) -> dict:
             (d / "document.txt").write_text(txt, encoding="utf-8")
             meta["text_chars"] = len(txt)
             meta["status"] = "ok" if txt else "failed: no text extracted"
+            if txt:
+                for a in attempts:
+                    print(f"       note: {a['url']} was refused ({a['error'][:80]}). "
+                          "Used the web page version, so page numbers will be missing.", flush=True)
         if url != src["url"] or r.url != url:
             meta["moved_or_alternate"] = True
         meta["attempts"] = attempts
